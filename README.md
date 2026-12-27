@@ -8,7 +8,7 @@
 
 ## 文字スロ ―MOJISLOT―
 
-### 読めるか、狙えるか。**言葉で獲る、技術介入ノーマル機。**
+### 読めるか、狙えるか。**言葉で獲る、技術介入機。**
 
 運で引くゲームじゃない。腕で獲るゲームだ。  
 ボーナスを射止め、目押しをねじ込み、ゲーム数を上乗せろ。
@@ -223,13 +223,10 @@ public/art/          # 画像（カットイン・図柄・狙え等の webp）
 tests/               # Vitest によるユニットテスト
 ```
 
-## 企画ドキュメント
-
-詳細な設計は `zikken/playground/mojislot-plan/` で管理：
-https://github.com/tukiguti/zikken/tree/main/playground/mojislot-plan
-
-出玉モデルの設計と実測は [spec/payout.md](https://github.com/tukiguti/zikken/blob/main/playground/mojislot-plan/spec/payout.md) の「水位」 を参照。
-
 ## ライセンス
 
-未定（リリース時に決定）
+© 2026 月口夕田. All rights reserved.
+
+ソースコードは閲覧用に公開しています。コード・画像・音声・文章の無断での転載、改変、再配布はご遠慮ください。
+
+出題者のボイスには VOICEVOX を使用しています（VOICEVOX:麒ヶ島宗麟 / 玄野武宏 / 剣崎雌雄 / 青山龍星 / 雀松朱司）。
